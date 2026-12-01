@@ -50,6 +50,20 @@ In addition to the CloudTrail data and S3 access we have provided artefacts from
 Please can you provide the hostname and username details of any victims of the C2 server?
 
 # my answers 
-hmm i found a python file . it has the access key and secrect key for aws to create session but does not look malicious 
+hmm i found a python file . it has the access key and secrect key for aws to create session but does not look malicious . but we see that it easily exposes it so will come in handy .
+
+i normalize the cloud trail data to event json and run that though a splunk instance via docker .
+
+the i look for traffic by source ip , whil i exluced internal traffic 10.0.0.0/8 ,172.16.0.0/12,192.168.0.0/16 and get the reamning userIdentity
+
+root
+forela-ec2-automation
+forela-securityadmin
+s3-user-sync
+
+and there we have it forela-ec2-automation is ans for first one .
+ second one . find found it first the ec2.py 
+ 
+
 
 ## Incident Summary
