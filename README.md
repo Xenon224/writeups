@@ -1,3 +1,12 @@
-these are my real writeups. I solve them, write gibberish , write my steps as I do it and then put it through ai to give me slop. very cool 
+CTF Writeups
 
-![noice](images/tamm-cat.png)
+Somehow, against all odds, I solved these challenges.
+
+This is where I dump my notes, terminal spam, half-coherent thoughts, and whatever explanation AI manages to hallucinate out of them.
+
+The flags are mine. The grammar is outsourced.
+
+Proceed with no expectations.
+
+
+![noice](images/image%20copy%203.png)
