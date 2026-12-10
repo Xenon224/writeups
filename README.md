@@ -9,4 +9,4 @@ The flags are mine. The grammar is outsourced.
 Proceed with no expectations.
 
 
-![noice](images/image%20copy%203.png)
+![noice](images/ellie-meme-the-last-of-us.gif)
